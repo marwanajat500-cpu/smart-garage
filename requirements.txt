@@ -1,0 +1,3 @@
+opencv-python\nmediapipe
+numpy\n
+pyserial\n
